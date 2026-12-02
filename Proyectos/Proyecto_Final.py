@@ -1,7 +1,7 @@
 #Nombres: 
 # Irma Saori Hernández Salas 221144843
 # Paul Isaac "Kandy" Reyes Campos 22103171
-# Ashley Fernanda Ruelas 226150833
+# Ashley Fernanda Ruelas Quevedo 226150833
 # Materia: Programación I
 
 import random  # librería estándar: sirve para revolver las preguntas
